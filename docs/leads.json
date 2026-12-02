@@ -1,6 +1,24 @@
 {
  "leads": [
   {
+   "id": "tg-marketing_jobs-11878",
+   "url": "https://t.me/marketing_jobs/11878",
+   "role": "Есть опыт в SMM, контенте или digital-маркетинге.",
+   "platform": "Telegram-чат",
+   "client": "Штатная вакансия",
+   "budget": null,
+   "budgetText": "",
+   "contacts": "@vbeteneva",
+   "summary": "Junior Marketing Manager в Shark ST Limited. Москва. О НАС: Мы делаем несколько AI-продуктов для международной аудитории. Среди них API для доступа к разным моделям, приложение для запуска моделей на своём компьютере, AI-ассистент и почта для AI-агентов. Для этих проектов мы ищем начинающих маркетологов, которые помогут привлекать пользователей. ЗАДАЧИ: Вести Discord, X и Reddit: находить сообщест…",
+   "level": "warn",
+   "verdictText": "Уточнить: бюджет не указан или только потолок",
+   "createdAt": "2026-12-02T08:00:41.526167Z",
+   "day": "2026-12-02",
+   "source": "bot",
+   "kind": "staff",
+   "niche": ""
+  },
+  {
    "id": "tg-work_editor-6839",
    "url": "https://t.me/work_editor/6839",
    "role": "Редактор ленты новостей",
