@@ -1,6 +1,24 @@
 {
  "leads": [
   {
+   "id": "tg-rabota_go-5080",
+   "url": "https://t.me/rabota_go/5080",
+   "role": "Creative Copywriter в Fledge",
+   "platform": "Telegram-чат",
+   "client": "Компания",
+   "budget": null,
+   "budgetText": "",
+   "contacts": "https://wantapply.com/creative-copywriter-at-fledge",
+   "summary": "Формат/Локация: Удаленка - Онлайн Fledge — международная продуктовая компания. Мы развиваем dating-продукт для США, Европы и других рынков. Команда раньше создала и масштабировала один из крупнейших дейтинг-сервисов в СНГ, и теперь этот опыт и технологическая экспертиза помогают развивать продукт для глобального рынка. Изучать аудиторию: что ее мотивирует, чего она боится, как ведет себя в дейтинг…",
+   "level": "warn",
+   "verdictText": "Уточнить: бюджет не указан или только потолок",
+   "createdAt": "2026-12-04T15:43:00.453172Z",
+   "day": "2026-12-04",
+   "source": "bot",
+   "kind": "company",
+   "niche": ""
+  },
+  {
    "id": "tg-digital_jobster-6722",
    "url": "https://t.me/digital_jobster/6722",
    "role": "SMM-специалист в компанию Tim Shtok Sound Studio",
