@@ -1,6 +1,24 @@
 {
  "leads": [
   {
+   "id": "tg-chooseajob-7907",
+   "url": "https://t.me/chooseajob/7907",
+   "role": "разработчик баз данных в ООО \"МИТ\"",
+   "platform": "Telegram-чат",
+   "client": "Штатная вакансия",
+   "budget": null,
+   "budgetText": "",
+   "contacts": "https://promopoisk.com/vacancy/razrabotchik-baz-dannyh-ooo-mit",
+   "summary": "Разработка интеграционных потоков Проектирование и реализация ETL/ELT-пайплайнов в Airflow: забор данных из источников, трансформация, загрузка в целевые хранилища (s3, postrgesql, oracle, kafka, файловые обмены). Разработка слоёв медальонной архитектуры в PostgreSQL: bronze (сырые данные), silver (очистка/нормализация), gold (витрины под F R). Работа через дата-контракты: согласование схем и гара…",
+   "level": "warn",
+   "verdictText": "Уточнить: бюджет не указан или только потолок",
+   "createdAt": "2026-12-05T16:30:36.345385Z",
+   "day": "2026-12-05",
+   "source": "bot",
+   "kind": "staff",
+   "niche": ""
+  },
+  {
    "id": "tg-freegolup-4530",
    "url": "https://t.me/freegolup/4530",
    "role": "SMM-менеджер / Контент-креатор",
