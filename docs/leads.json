@@ -1,6 +1,24 @@
 {
  "leads": [
   {
+   "id": "tg-tinder_tm-7250",
+   "url": "https://t.me/tinder_tm/7250",
+   "role": "Продюсер для эксперта Фарида Чувтаева — CHIKA RUN | Женское спортивное сообщество, которое объединяе",
+   "platform": "Telegram-чат",
+   "client": "⭐ Частный заказчик: психолог",
+   "budget": null,
+   "budgetText": "",
+   "contacts": "@its_farida",
+   "summary": "Фарида Чувтаева https://www.instagram.com/chikaarun?obrf=MWt5ZTZ5a2I2a2UzaA%3D%3D&utm_source=qr * Контактные данные Телеграм: @its_farida Проект CHIKA RUN | Женское спортивное сообщество, которое объединяет девушек через движение, спорт, общение и новые знакомства мы создаём пространство, в котором женщины становятся сильнее, увереннее, находят подруг, пробуют новое и меняют качество своей жизни з…",
+   "level": "warn",
+   "verdictText": "Уточнить: эксперт ищет продюсера, условия обсуждаются",
+   "createdAt": "2026-12-08T11:50:20.914541Z",
+   "day": "2026-12-08",
+   "source": "bot",
+   "kind": "private",
+   "niche": "психолог"
+  },
+  {
    "id": "tg-marketing_jobs-11891",
    "url": "https://t.me/marketing_jobs/11891",
    "role": "Маркетолог в Thesis. Удаленка.",
