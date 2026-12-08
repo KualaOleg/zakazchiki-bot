@@ -1,6 +1,24 @@
 {
  "leads": [
   {
+   "id": "tg-smmlancer-9025",
+   "url": "https://t.me/smmlancer/9025",
+   "role": "PR-manager / Маркетолог / Influencer в gamedev-студию Next Genium",
+   "platform": "Telegram-чат",
+   "client": "Штатная вакансия",
+   "budget": 80000,
+   "budgetText": "от 80 000 ₽",
+   "contacts": "@nextgen_hr_mark",
+   "summary": "Инди-студия Next Genium (12 проектов в разработке) расширяет маркетинговую команду и ищет специалистов для привлечения аудитории и роста вишлистов в Steam. Роль подходит как начинающим, так и опытным маркетологам — готовы рассматривать кандидатов с собственными идеями и стратегиями. Доход: 30 000 – 80 000 ₽/мес. (вилка, net или gross не указано — уточнить). Разброс большой, зависит от грейда (Juni…",
+   "level": "ok",
+   "verdictText": "Подходит",
+   "createdAt": "2026-12-08T15:23:20.822777Z",
+   "day": "2026-12-08",
+   "source": "bot",
+   "kind": "staff",
+   "niche": ""
+  },
+  {
    "id": "tg-mediajobs_ru-6201",
    "url": "https://t.me/mediajobs_ru/6201",
    "role": "SMM-менеджер / Контент-креатор в Ergonomika",
