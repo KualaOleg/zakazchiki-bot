@@ -1,6 +1,24 @@
 {
  "leads": [
   {
+   "id": "tg-rabota_freelancee-4403",
+   "url": "https://t.me/rabota_freelancee/4403",
+   "role": "SMM-менеджер в онлайн-школу",
+   "platform": "Telegram-чат",
+   "client": "Штатная вакансия: психолог",
+   "budget": 100000,
+   "budgetText": "от 100 000 ₽",
+   "contacts": "https://vetka.dnative.ru/employer-jobs/896",
+   "summary": "Одна из крупнейших IT-платформ в России с курсами от топовых экспертов в lifestyle-сегменте: красота, здоровье и саморазвитие. На платформе более 1 000 000 пользователей из 25+ стран. Компания активно внедряет AI и следует data-driven подходу. Контент-план и ежедневный постинг: ВКонтакте, Telegram, Instagram*, MAX. Продающие и вовлекающие тексты, сторис, прогревы к продажам и подписке. Сценарии и …",
+   "level": "ok",
+   "verdictText": "Подходит",
+   "createdAt": "2026-12-19T10:28:00.827729Z",
+   "day": "2026-12-19",
+   "source": "bot",
+   "kind": "staff",
+   "niche": "психолог"
+  },
+  {
    "id": "tg-rabota_freelancee-4402",
    "url": "https://t.me/rabota_freelancee/4402",
    "role": "Трезвый маркетолог (контент / SMM / комьюнити) в Институт Бизнес Аналитики",
