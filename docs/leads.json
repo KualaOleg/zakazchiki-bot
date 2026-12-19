@@ -1,6 +1,24 @@
 {
  "leads": [
   {
+   "id": "tg-digital_jobster-6783",
+   "url": "https://t.me/digital_jobster/6783",
+   "role": "SMM-менеджер в онлайн-школу",
+   "platform": "Telegram-чат",
+   "client": "Штатная вакансия: психолог",
+   "budget": 100000,
+   "budgetText": "от 100 000 ₽",
+   "contacts": "https://vetka.dnative.ru/employer-jobs/896",
+   "summary": "Формат/Локация: Удаленка - Онлайн Одна из крупнейших IT-платформ в России с курсами от топовых экспертов в lifestyle-сегменте: красота, здоровье и саморазвитие. На платформе более 1 000 000 пользователей из 25+ стран. Компания активно внедряет AI и следует data-driven подходу. Контент-план и ежедневный постинг: ВКонтакте, Telegram, Instagram*, MAX. Продающие и вовлекающие тексты, сторис, прогревы …",
+   "level": "ok",
+   "verdictText": "Подходит",
+   "createdAt": "2026-12-19T15:03:01.009267Z",
+   "day": "2026-12-19",
+   "source": "bot",
+   "kind": "staff",
+   "niche": "психолог"
+  },
+  {
    "id": "tg-rabota_freelancee-4404",
    "url": "https://t.me/rabota_freelancee/4404",
    "role": "SMM-менеджер компанию TEDDY FOOD",
