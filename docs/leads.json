@@ -1,6 +1,24 @@
 {
  "leads": [
   {
+   "id": "tg-tinder_tm-7281",
+   "url": "https://t.me/tinder_tm/7281",
+   "role": "Продюсер для эксперта Наталья Люфа — Эзотерика, нумерология, энергопрактики и самопознание",
+   "platform": "Telegram-чат",
+   "client": "⭐ Частный заказчик: психолог",
+   "budget": null,
+   "budgetText": "",
+   "contacts": "@Natalya_LyuFa_INAYA, @NataliLiufa",
+   "summary": "Наталья Люфа https://vk.ru/nataliliufa999 https://vk.ru/quantum_nl https://vk.com/svet.dushi.nataliliufa https://t.me/Natalya_LyuFa_INAYA Контактные данные: Телеграм: @NataliLiufa Проект Эзотерика, нумерология, энергопрактики и самопознание Название проекта: Закрытый Клуб «Истинные Отношения» Сообщество «Творческая мастерская «Свет Души» Канал в ТГ Путь Души - Сознания Сильные стороны: 17 лет прак…",
+   "level": "warn",
+   "verdictText": "Уточнить: эксперт ищет продюсера, условия обсуждаются",
+   "createdAt": "2026-12-23T14:34:24.583106Z",
+   "day": "2026-12-23",
+   "source": "bot",
+   "kind": "private",
+   "niche": "психолог"
+  },
+  {
    "id": "tg-smmlancer-9068",
    "url": "https://t.me/smmlancer/9068",
    "role": "Где искать работу, если hh и Avito не работают",
